@@ -1,0 +1,73 @@
+@import "@fontsource-variable/cairo";
+
+:root {
+  font-family: "Cairo Variable", sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  font-family: "Cairo Variable", sans-serif;
+}
+
+body,
+button,
+input,
+select,
+textarea,
+.n-config-provider,
+.n-button,
+.n-input,
+.n-tabs,
+.n-form,
+.n-form-item,
+.n-card,
+.n-menu,
+.n-data-table,
+.n-dialog,
+.n-modal {
+  font-family: "Cairo Variable", sans-serif !important;
+}
+
+button, input, select, textarea {
+  font: inherit;
+}
+
+
+/* Dashboard type scale */
+#container,
+#iniHeader {
+  font-family: "Cairo Variable", sans-serif !important;
+}
+
+#container {
+  font-size: 16px;
+}
+
+#container .n-button,
+#container .n-input,
+#container .n-input__input-el,
+#container .n-base-selection,
+#container .n-tabs-tab,
+#container .n-form-item-label__text,
+#container .n-data-table,
+#container .n-pagination,
+#container .n-tag,
+#container .n-alert,
+#container .n-card__header,
+#container .n-menu-item-content-header,
+#iniHeader .n-button {
+  font-size: 15px !important;
+  font-family: "Cairo Variable", sans-serif !important;
+}
+
+#container h1 {
+  font-size: clamp(1.55rem, 2.2vw, 2rem);
+}
+
+#container h2 {
+  font-size: clamp(1.2rem, 1.7vw, 1.5rem);
+}
