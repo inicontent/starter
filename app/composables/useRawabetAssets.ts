@@ -1,13 +1,13 @@
-const RAWABET_BRAND_LOGO = '/uploads/main/4e8408ac55a6684410d9342356de2791.png';
-const RAWABET_BRAND_ICON = '/uploads/main/6d232c19bf76bf5ff1cf8609087558c2.png';
+const RAWABET_BRAND_LOGO = '/brand-mark.svg';
+const RAWABET_BRAND_ICON = '/brand-mark.svg';
 
 type LegacyAssetKind = 'avatar' | 'thumbnail' | 'main';
 
 export function useRawabetAssets() {
   const config = useRuntimeConfig();
   const base = String(config.public?.rawabetLegacyBase || 'https://rawa.bet').replace(/\/+$/, '');
-  const brandLogo = `${base}${RAWABET_BRAND_LOGO}`;
-  const brandIcon = `${base}${RAWABET_BRAND_ICON}`;
+  const brandLogo = RAWABET_BRAND_LOGO;
+  const brandIcon = RAWABET_BRAND_ICON;
 
   function assetUrl(value: any, kind: LegacyAssetKind = 'main'): string | null {
     if (!value) return null;

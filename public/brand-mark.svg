@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="rawa.bet">
+  <rect width="64" height="64" rx="16" fill="#ff6b35"/>
+  <g fill="none" stroke="#141416" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round" transform="translate(17.6 17.6) scale(1.2)">
+    <path d="M9 15l6-6"/>
+    <path d="M11 6l.463-.536a5 5 0 0 1 7.071 7.072l-.534 .464"/>
+    <path d="M13 18l-.397 .534a5.068 5.068 0 0 1 -7.127 0a4.972 4.972 0 0 1 0 -7.071l.524 -.463"/>
+  </g>
+</svg>
