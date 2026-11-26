@@ -32,8 +32,10 @@ const isArabic = computed(() => language.value === "ar");
   overflow: hidden;
   padding: clamp(22px, 5vw, 56px) 18px;
   isolation: isolate;
+  color-scheme: dark;
   background: radial-gradient(ellipse at 8% 12%, rgba(255, 125, 77, 0.11), transparent 34%),
-    radial-gradient(ellipse at 92% 90%, rgba(121, 102, 255, 0.12), transparent 36%);
+    radial-gradient(ellipse at 92% 90%, rgba(121, 102, 255, 0.12), transparent 36%),
+    #0b0c0f;
 }
 
 .rawabet-auth-page__glow {
@@ -154,6 +156,33 @@ const isArabic = computed(() => language.value === "ar");
   border-radius: 14px;
   background: rgba(255, 255, 255, 0.045);
   transition: border-color 160ms ease, box-shadow 160ms ease, background 160ms ease;
+}
+
+.rawabet-auth-form :deep(.n-input__input-el),
+.rawabet-auth-form :deep(.n-input__textarea-el) {
+  color: #f7f5f2 !important;
+  -webkit-text-fill-color: #f7f5f2;
+  caret-color: #ff8958;
+  opacity: 1;
+}
+
+.rawabet-auth-form :deep(.n-input__input-el:-webkit-autofill),
+.rawabet-auth-form :deep(.n-input__input-el:-webkit-autofill:hover),
+.rawabet-auth-form :deep(.n-input__input-el:-webkit-autofill:focus) {
+  -webkit-text-fill-color: #f7f5f2;
+  box-shadow: 0 0 0 1000px #202126 inset;
+  transition: background-color 99999s ease-out;
+}
+
+.rawabet-auth-form :deep(.n-input__placeholder) {
+  color: rgba(255, 255, 255, 0.62);
+  opacity: 1;
+}
+
+.rawabet-auth-form :deep(.n-input__icon),
+.rawabet-auth-form :deep(.n-input__suffix .n-icon),
+.rawabet-auth-form :deep(.n-input__eye) {
+  color: rgba(255, 255, 255, 0.58);
 }
 
 .rawabet-auth-form :deep(.n-input:hover),
