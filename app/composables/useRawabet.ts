@@ -2,7 +2,7 @@ import Inison from "inison";
 
 export function useRawabet() {
   const config = useRuntimeConfig();
-  const apiBase = config.public?.apiBase || "https://eu.api.inicontent.com/";
+  const apiBase = config.public?.apiBase || "https://eu-api.inicontent.com/";
   const dbSlug = "rawabet";
 
   const dataUrl = (table: string) => `${apiBase}${dbSlug}/${table}`;

@@ -42,7 +42,7 @@ import { summarizeAnalytics } from '~/composables/useRawabetAnalytics';
 definePageMeta({ middleware:['database','user','dashboard','global'], layout:'dashboard' });
 const config=useRuntimeConfig();
 const { locale,isArabic }=useRawabetLocale();
-const apiBase=config.public?.apiBase||'https://eu.api.inicontent.com/';
+const apiBase=config.public?.apiBase||'https://eu-api.inicontent.com/';
 const pending=ref(true),error=ref(''),links=ref<any[]>([]),events=ref<any[]>([]),totalClicks=ref(0);
 const {loadAnalytics}=useRawabetAnalytics();
 const copy={

@@ -24,7 +24,7 @@ import { summarizeAnalytics } from '~/composables/useRawabetAnalytics';
 definePageMeta({middleware:['database','user','dashboard','global'],layout:'dashboard'});
 const route=useRoute(),config=useRuntimeConfig();
 const {locale,isArabic}=useRawabetLocale();
-const apiBase=config.public?.apiBase||'https://eu.api.inicontent.com/';
+const apiBase=config.public?.apiBase||'https://eu-api.inicontent.com/';
 const id=String(route.params.id||'');
 const pending=ref(true),error=ref(''),link=ref<any>(null),events=ref<any[]>([]);
 const {loadAnalytics}=useRawabetAnalytics();

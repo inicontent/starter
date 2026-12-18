@@ -4,5 +4,5 @@ export function useApiBase(databaseSlug?: string): string {
   const config = useRuntimeConfig();
   return databaseSlug === "inicontent"
     ? (config.public?.mainApiBase || "https://api.inicontent.com/")
-    : (config.public?.apiBase || "https://eu.api.inicontent.com/");
+    : (config.public?.apiBase || "https://eu-api.inicontent.com/");
 }

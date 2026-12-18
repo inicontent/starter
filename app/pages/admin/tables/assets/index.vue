@@ -24,7 +24,7 @@ import Inison from 'inison';
 definePageMeta({ middleware:['database','user','dashboard','table','global'], layout:'dashboard' });
 const config=useRuntimeConfig();
 const {locale,isArabic}=useRawabetLocale();
-const apiBase=String(config.public?.apiBase||'https://eu.api.inicontent.com/').replace(/\/+$/,'');
+const apiBase=String(config.public?.apiBase||'https://eu-api.inicontent.com/').replace(/\/+$/,'');
 const assetsEndpoint=`${apiBase}/rawabet/assets`;
 const fileInput=ref<HTMLInputElement|null>(null),selected=ref<File[]>([]),files=ref<any[]>([]);
 const pending=ref(true),uploading=ref(false),dragging=ref(false),progress=ref(0),currentFile=ref(''),message=ref(''),error=ref(false);

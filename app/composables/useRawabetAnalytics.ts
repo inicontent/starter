@@ -12,7 +12,7 @@ const analyticsCache = new Map<string, { expiresAt: number; rows: any[] }>();
 export function useRawabetAnalytics() {
   const config = useRuntimeConfig();
   const { locale } = useRawabetLocale();
-  const apiBase = String(config.public?.apiBase || 'https://eu.api.inicontent.com/').replace(/\/+$/, '');
+  const apiBase = String(config.public?.apiBase || 'https://eu-api.inicontent.com/').replace(/\/+$/, '');
 
   async function loadAnalytics(linkId?: string | number, force = false) {
     const cacheKey = linkId === undefined ? 'global' : `link:${linkId}`;
